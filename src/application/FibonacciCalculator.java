@@ -20,10 +20,11 @@ public class FibonacciCalculator {
 	
 	public static void main(String[] args) {
 		
-		Scanner sc = new Scanner(System.in);
 		FibonacciCalculator fibonacci = new FibonacciCalculator();
+		Scanner sc = new Scanner(System.in);
 		fibonacci.printFibonnaci(sc.nextInt());
 		sc.close();
+		
 	}
 
 }
